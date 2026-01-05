@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+   <data noupdate="1">
+                
+        <record id="author_1" model="library.author">
+            <field name="name">F. Scott Fitzgerald</field>
+        </record>
+        <record id="author_2" model="library.author">
+            <field name="name">George Orwell</field>
+        </record>
+        <record id="author_3" model="library.author">
+            <field name="name">Harper Lee</field>
+        </record>
+
+        <record id="book_1" model="library.book">
+            <field name="name">The Great Gatsby</field>
+            <field name="author_id" ref="author_1"/>
+            <field name="price">10.99</field>
+        </record>
+        <record id="book_2" model="library.book">
+            <field name="name">1984</field>
+            <field name="author_id" ref="author_2"/>
+            <field name="price">8.99</field>
+        </record>
+
+        <record id="book_3" model="library.book">
+            <field name="name">To Kill a Mockingbird</field>
+            <field name="author_id" ref="author_3"/>
+            <field name="price">12.50</field>
+        </record>
+
+
+    </data>
+</odoo>
